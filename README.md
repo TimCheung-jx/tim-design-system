@@ -1,13 +1,17 @@
 # Tim's Design Skill
 
+[中文](#中文说明) · [English](#english)
+
+---
+
+## 中文说明
+
 一套给 AI 看的个人品牌设计系统。本设计系统的原创作者是[Esther不二]。
 告诉 AI 用什么颜色、字体、布局、组件，以及什么绝对不能用。
 
 等于把审美写成了操作手册，AI 每次帮我做页面时必须翻这本手册，不能自由发挥。
 
----
-
-## 它能做什么
+### 它能做什么
 
 把一段文字/一篇文章/一个需求，变成风格统一、有品牌感的 HTML 页面。
 
@@ -17,9 +21,7 @@
 - **App型/功能型** — 功能优先、交互感
 - **小红书图文卡片** — 3:4比例、字大、手机可读、一键导出PNG
 
----
-
-## 核心逻辑
+### 核心逻辑
 
 ```
 SKILL.md（流程 — AI按什么步骤干活）
@@ -36,9 +38,7 @@ assets/template-*.html（起点 — 从模板改，不从零写）
 - AI 不能随便写样式 → 必须从组件库里选
 - AI 做完要自检 → 对照 checklist 逐条过，P0 不过就打回
 
----
-
-## 文件结构
+### 文件结构
 
 ```
 esther-design-system/
@@ -61,9 +61,7 @@ esther-design-system/
     └── scene-cards.md              小红书卡片场景规范
 ```
 
----
-
-## 7步工作流
+### 7步工作流
 
 AI 每次做设计必须按这个顺序走：
 
@@ -77,11 +75,9 @@ AI 每次做设计必须按这个顺序走：
 | 6 | 对照 checklist 自检 | P0 不过就打回 |
 | 7 | 交付 HTML 文件 | 浏览器打开就能看 |
 
----
+### 品牌基因
 
-## 品牌基因
-
-### 三色
+#### 三色
 
 | 颜色 | 色值 | 比例 |
 |------|------|------|
@@ -89,7 +85,7 @@ AI 每次做设计必须按这个顺序走：
 | 黄 | `#F4D758` | 30% |
 | 红 | `#E84A5F` | 10% |
 
-### 字体
+#### 字体
 
 | 用途 | 字体 |
 |------|------|
@@ -99,17 +95,15 @@ AI 每次做设计必须按这个顺序走：
 | 手写/注释 | Caveat |
 | 代码/终端 | Fira Code |
 
-### 气质
+#### 气质
 
 简约、优雅
 
-### 禁忌
+#### 禁忌
 
 蓝紫渐变 · glassmorphism · neon · bounce动画 · Inter/Roboto · 所有section居中 · HTML默认blockquote/列表/表格 · 看起来像AI生成的通用模板
 
----
-
-## 组件库（2988行）
+### 组件库（2988行）
 
 所有可用的"零件"，每个都是写好的 HTML+CSS 代码，AI 直接复制进去用：
 
@@ -118,9 +112,7 @@ AI 每次做设计必须按这个顺序走：
 - 代码面板 × 4种（暗色终端 / 亮色snippet / diff对比 / 多Tab）
 - 流程步骤条 · Do/Don't对比 · Pull Quote · 聊天气泡 · 导航栏 · 日历 · 书卡 · 机票/住宿卡 ……
 
----
-
-## 质量检查
+### 质量检查
 
 做完逐条对照：
 
@@ -130,9 +122,7 @@ AI 每次做设计必须按这个顺序走：
 
 **P2（加分）：** 图片溢出容器 · 深色面板打破节奏 · 装饰元素克制 · prefers-reduced-motion
 
----
-
-## 怎么用（Fork指南）
+### 怎么用（Fork指南）
 
 1. Fork 这个仓库
 2. 改 `brand-dna.md` — 换成你的颜色、字体、气质关键词
@@ -143,10 +133,47 @@ AI 每次做设计必须按这个顺序走：
 
 核心不是这些文件本身，是**你的审美判断力**。文件只是把你的判断写成了 AI 能执行的规则。
 
----
-
-## 关于
+### 关于
 
 Made by [Esther不二](https://github.com/esthersjw) — 在AI时代认真生活的女生
 
 灵感来源：[归藏 op7418](https://github.com/op7418) 的 PPT Design Skill
+
+---
+
+## English
+
+A personal brand design system written as an **executable handbook for AI agents** (originally created by [Esther不二](https://github.com/esthersjw)). It defines exact colors, typography, layouts, reusable components, and strict taboos so AI stops improvising generic templates.
+
+### Supported Formats
+
+- **Tutorial / Guide pages** — clear hierarchy, step-by-step flow
+- **Landing / Event pages** — visual punch and pacing
+- **App / Utility interfaces** — function-first, interactive feel
+- **Social cards (3:4 Xiaohongshu format)** — mobile-first typography, one-click PNG export
+
+### Core Workflow
+
+```text
+SKILL.md (7-step workflow)
+   ↓
+brand-dna.md + references/* (design tokens, 15 layouts, 2,988-line component library)
+   ↓
+assets/template-*.html (starter skeletons)
+```
+
+### Brand DNA
+
+- **Palette (60/30/10)**: Blue `#2B7FD8` · Yellow `#F4D758` · Red `#E84A5F`
+- **Typography**: Huiwen Mincho / Noto Sans SC · Fraunces italic · Caveat · Fira Code
+- **Tone**: Minimal, editorial, refined
+- **Taboos**: Blue-purple gradients, glassmorphism, neon, bounce animations, Inter/Roboto, centered-everything layouts, raw unstyled HTML elements, generic AI-slop templates.
+
+### How to Fork & Customize
+
+1. Fork this repository.
+2. Edit `brand-dna.md` with your own colors, fonts, and tone.
+3. Replace `assets/avatar.jpg` with your own avatar.
+4. Load the folder into your AI agent's skills/context directory and instruct it to read `SKILL.md` before designing.
+
+Inspired by [op7418](https://github.com/op7418)'s PPT Design Skill.
