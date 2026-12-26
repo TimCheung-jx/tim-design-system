@@ -1,5 +1,9 @@
 # Tim's Design Skill
 
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE)
+[![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
+![Design System](https://img.shields.io/badge/Design-System-orange.svg)
+
 [中文](#中文说明) · [English](#english)
 
 ---
